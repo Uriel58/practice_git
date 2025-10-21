@@ -29,3 +29,6 @@ build/
 # Linux / Windows 相關檔案
 *.swp
 Thumbs.db
+
+node_modules/
+*.log
